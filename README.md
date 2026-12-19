@@ -1,4 +1,4 @@
-🌱 SkillNest – Skill Development & Learning Platform
+##🌱 SkillNest – Skill Development & Learning Platform
 
 **Empowering Learners to Discover, Develop, and Showcase Their Skills**
 
